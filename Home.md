@@ -1,6 +1,6 @@
 Welcome to the ITConnect-UW-WP-Child wiki!
 
-WP-UWConnect is a wordpress plugin that creates an interface between a UW Connect service and ITConnect.
+ITConnect-UW-WP-Child is a wordpress theme for ITConnect.
 
 The following are links to coding standards for all of the languages that used in this plugin:
 
